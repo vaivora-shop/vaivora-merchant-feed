@@ -1275,8 +1275,8 @@
       <description>Lentelė pagaminta iš buko medienos.Estetiškai patraukli, patvari.Rekomenduojama plauti rankomis.</description>
       <link>https://vaivora.shop/medine-pjaustymo-lentele</link>
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/17bc83ec-8373-4f51-95fb-b3002bbe7531.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>3.10 EUR</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:price>3.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -1435,17 +1435,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>bambukiniu-uzkandziu-sakutes-85-cm-100vnt</g:id>
-      <title>Bambukinių užkandžių šakutės 8,5 CM, 100vnt</title>
-      <description>Bambukinių užkandžių šakutės 8,5 CM, 100vnt</description>
-      <link>https://vaivora.shop/bambukiniu-uzkandziu-sakutes-85-cm-100vnt</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/e53bb019-9a7c-4f99-9bb1-be18e6ea2ad5.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1.65 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>darzoviu-zuvu-skustukas</g:id>
       <title>Daržovių, žuvų skustukas DI7265</title>
       <description>Daržovių, žuvų skustukas DI7265</description>
@@ -1563,28 +1552,6 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/97e841d2-7a78-41fd-8f1c-532e17d3c59e.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>7.30 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>pomidoru-peilis-fiskars-12cm-functional-form</g:id>
-      <title>Pomidorų peilis Fiskars 12cm Functional Form</title>
-      <description>Minkšta danga, dėl kurios peilis sunkiau slysta rankoje.Medžiaga: nerūdijantis plienas ir plastikas.Galima plauti indaplovėje.</description>
-      <link>https://vaivora.shop/pomidoru-peilis-fiskars-12cm-functional-form</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/fc75bbc2-17b5-4904-a143-692328f48b86.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>11.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>-fiskars-santoku-peilis-funkcine-forma-16-cm</g:id>
-      <title>FISKARS Santoku peilis, funkcinė forma, 16 cm</title>
-      <description>Santoku peilis 16 cm „Functional Form“ – tai azijietiško tipo peilis, skirtas mėsai, žuviai ir daržovėms pjaustyti. Ašmenys, pagaminti iš aukštos kokybės japoniško nerūdijančio plieno, garantuoja ilgalaikį aštrumą ir atsparumą korozijai. Ergonomiška rankena su neslystančia „Softouch“ danga garant...</description>
-      <link>https://vaivora.shop/-fiskars-santoku-peilis-funkcine-forma-16-cm</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/84cdb151-a70e-4e54-a391-6497ab8cf3c4.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>23.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -1893,17 +1860,6 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/88314521-c502-4fc6-8cae-e1f7d6df69b0.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4.35 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>pasididinantis-indas-su-silikonine-tarpine-4l</g:id>
-      <title>Pasididinantis indas su silikonine tarpine, 4l</title>
-      <description>Itin praktiškas indas taupantis vietą virtuvėje!Talpa 4l</description>
-      <link>https://vaivora.shop/pasididinantis-indas-su-silikonine-tarpine-4l</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/fbfd0281-cc9c-4e17-b31e-9a6c394161c8.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>2.70 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2282,17 +2238,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>plastikine-kelionine-muiline-su-dangteliu1</g:id>
-      <title>Plastikinė kelioninė muilinė su dangteliu</title>
-      <description>PLASTIKINĖ MUILINĖ SU DANGTELIUKiekis dėžutėje: 1 vnt.Matmenys: 11,8 cm / 9 cm / 4,2 cmBūtinas vonios kambario aksesuaras, itin naudingas keliaujant.Pagaminta iš lengvai valomo plastiko.PASTABA! NUOTRAUKOS YRA ILIUSTRACINĖS</description>
-      <link>https://vaivora.shop/plastikine-kelionine-muiline-su-dangteliu1</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/3e7a89b1-a3ab-43de-a88c-1b6d0144f1d7.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>0.90 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>tualetinio-popieriaus-laikiklis-uzdaras-ivairios-s</g:id>
       <title>Tualetinio popieriaus laikiklis, uždaras , įvairios spalvos</title>
       <description>Tualetinio popieriaus laikiklisPagamintas iš plastikoPridedami tvirtinimo varžtaiLengva montuotiEstetiškas ir higieniškasMatmenys:apie 14,5 x 12 cmaukštis apie 13 cmDėl spalvos pasirinkimo teirautis nurodytais kontaktais.</description>
@@ -2311,17 +2256,6 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/c206c34d-e609-4b1b-93c6-259b362f83e9.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>york-klozeto-sepetys-su-pagrindu-1-komplektas-ivai</g:id>
-      <title>York tualeto šepetys su pagrindu, 1 komplektas, įvairių spalvų</title>
-      <description>„York“ tualeto šepetys su pagrindu, 1 komplektas, įvairių spalvų.Universalaus dizaino STYLE tualeto valymo rinkinys leidžia naudoti šepetį tradiciniu arba pakabinamu būdu. Novatoriška šepečio forma prisitaiko prie tualeto dubens, todėl lengvai pašalinsite nešvarumus iš kiekvieno kampelio ir plyši...</description>
-      <link>https://vaivora.shop/york-klozeto-sepetys-su-pagrindu-1-komplektas-ivairiu-spalvu</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/00093408-3319-416d-bb4c-2350bb08250e.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>3.70 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2821,17 +2755,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>arbatinukas-su-uzpilu-charme-simax-11-l-</g:id>
-      <title>Arbatinukas su užpilu Charme Simax 1,1 l</title>
-      <description>Pagamintas iš borosilikatinio stiklo, atsparaus aukštai ir žemai temperatūrai (nuo -40 °C iki 300 °C), šis ąsotis atrodo elegantiškai, kai verdate mėgstamą arbatą, kavą, žoleles ar kitus karštus gėrimus.Didelė talpa – 1,1 litroĮrengtas specialus metalinis filtras birių arbatų ruošimuiGalima plaut...</description>
-      <link>https://vaivora.shop/arbatinukas-su-uzpilu-charme-simax-11-l-</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/c23326c0-0787-48ce-8dfe-f90b204ba0af.jpg</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>19.90 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>apvalus-indas-biriems-produktams-18l</g:id>
       <title>Apvalus indas biriems produktams 1.8l, DI9210</title>
       <description>✅ Puikus laikymo sprendimas: ši apvali talpykla yra puiki priemonė dideliems maisto produktams laikyti, išlaikant juos šviežius ir apsaugotus.✅ Praktiška ir universali: puikiai tinka bet kuriai virtuvės erdvei – puikiai tinka spintelėms, sandėliukams ar stalviršiams.✅ Patvari ir tvirta: pagaminta...</description>
@@ -3059,17 +2982,6 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/5f7a8b58-5430-4cdd-bb9a-546990916c91.jpg</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>2.10 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>york-plienine-skalbiniu-virve-su-itempikliu-skalbi</g:id>
-      <title>„York“ plieninė skalbinių virvė su įtempikliu skalbiniams, 20 metrų</title>
-      <description>Prekės ženklas: YorkIlgis: 20 mMedžiaga: Nerūdijantis plienas su PVC dangaSpalvos: Atsitiktinės (mėlyna, geltona, žalia, oranžinė, balta)Pakuotės kiekis: 1 vnt.Svoris: 0,199 kgRinkitės York – patikimą sprendimą, kuris tarnaus ilgus metus. Patirkite komfortą ir ilgaamžiškumą jau šiandien!</description>
-      <link>https://vaivora.shop/york-plienine-skalbiniu-virve-su-itempikliu-skalbiniams-20-metru</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/b4dc2989-6ec0-40a1-bcf2-6ad1630423f4.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>3.40 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3565,17 +3477,6 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/b0add756-14d0-4c75-9a93-82dce43c3f2f.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>5.70 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>besisukantis-torto-stovas-odelo-od2154</g:id>
-      <title>Besisukantis torto stovas Odelo OD2154</title>
-      <description>PRODUKTO SAVYBĖS:ODELO prekės ženklo produktasBesisukantis torto stovas lengvam torto dekoravimui.Būtinas daiktas kiekvienam torto dekoravimo entuziastui.Lengva valyti.TECHNINIAI DUOMENYS:Skersmuo: 27,5 cmAukštis: 6,5 cmSpalva: balta</description>
-      <link>https://vaivora.shop/besisukantis-torto-stovas-odelo-od2154</link>
-      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/45904a10-c67c-4fe7-99e0-dd20515ae1b8.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>7.90 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6584,7 +6485,7 @@
     </item>
     <item>
       <g:id>kavamale-esperanza-ekc002k</g:id>
-      <title>Kavamalė Esperanza Lugo EKC002K</title>
+      <title>Kavamalė Esperanza Lungo EKC002K</title>
       <description>AprašymasPradėkite dieną su aromatinga, šviežia kava, sumalta prieš pat plikymą. Mūsų „Esperanza LUNGO“ kavamalė leidžia tai padaryti greitai ir lengvai, o jūs galite reguliuoti malimo rupumą pagal savo pageidavimus. Sukurta specialiai kavos žinovams, kuriems kava yra ne tik gėrimas, bet ir būdas...</description>
       <link>https://vaivora.shop/kavamale-esperanza-ekc002k</link>
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/71dcafbd-d175-4d76-abaf-e40cbaf079a4.jpg</g:image_link>
@@ -9483,6 +9384,50 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/35765201-03d4-4d81-94c1-cc6a10d4c562.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>17.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>600-led-kalediniu-eglutes-lempuciu-100-m-skirtu-na</g:id>
+      <title>600 LED kalėdinių eglutės lempučių, 100 m, skirtų naudoti patalpose ir lauke, su mirgėjimo efektu</title>
+      <description>PAGRINDINĖS SAVYBĖS600 LED lempučių – tankus, tolygus apšvietimas per visą ilgį100 m ilgis – didelė aprėptis, nereikia jungti kelių girliandų tarpusavyje GALIMI ĮVAIRŪS SPALVŲ VARIANTAI (ŽR. ŽEMIAU) – klasikiškai, šventiškai atmosferai sukurti Tinka naudoti tiek viduje, tiek lauke – puikiai...</description>
+      <link>https://vaivora.shop/600-led-kalediniu-eglutes-lempuciu-100-m-skirtu-naudoti-patalpose-ir-lauke-su-mirgejimo-efektu</link>
+      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/2717dd87-30fd-4b00-a1b9-d94be14d0bcf.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>53.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>2000-led-kalediniu-eglutes-lempuciu-160-m-skirtu-n</g:id>
+      <title>2000 LED kalėdinių eglutės lempučių, 160 m, skirtų naudoti patalpose ir lauke, su mirgėjimo efektu</title>
+      <description>PAGRINDINĖS SAVYBĖS 2000 LED lempučių – tankus, tolygus apšvietimas per visą ilgį 160 m ilgis – didelė aprėptis, nereikia jungti kelių girliandų tarpusavyje Tinka naudoti tiek viduje, tiek lauke – puikiai tinka eglutėms, terasoms, pastatų fasadams ir tvoroms puošti Maitinimas iš elekt...</description>
+      <link>https://vaivora.shop/2000-led-kalediniu-eglutes-lempuciu-160-m-skirtu-naudoti-patalpose-ir-lauke-su-mirgejimo-efektu</link>
+      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/6a9efab4-66f2-40f4-a9f4-3d23c582ccff.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>94.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>led-kaledine-girlianda-siltai-balta-balta-ivairias</g:id>
+      <title>LED kalėdinė girlianda, šiltai balta, balta, įvairiaspalvė, 2400 LED lempučių, žalia plona vielutė, mirgėjimo efektas 100 m</title>
+      <description>✨ 100 M KALĖDINĖ GIRLIANDA – 2400 MIKRO LED LEMPUČIŲ – ŠILTOS BALTOS SPALVOS SU „MIRGĖJIMO“ EFEKTUSukurkite įspūdingą šventinį vaizdą naudodami šią 100 metrų ilgio girliandą, kurioje yra 2400 mikro LED lempučių.Lankstus varinis laidas leidžia lengvai išdėlioti girliandą ant eglutės, turėklų, vain...</description>
+      <link>https://vaivora.shop/led-kaledine-girlianda-siltai-balta-balta-ivairiaspalve-2400-led-lempuciu-zalia-plona-vielute-mirgejimo-efektas-100-m</link>
+      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/82dbfefb-bf13-43c0-af9b-af5119848522.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>61.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>1200-led-eglutes-girlianda-50-m-ant-plonos-vielute</g:id>
+      <title>1200 LED eglutės girlianda, 50 m, ant plonos vielutės, su mirgėjimo efektu, IP44 apsaugos klasė</title>
+      <description>🎄 1200 LED KALĖDINIŲ LEMPUČIŲ – 50 M – BALTOS ARBA ĮVAIRIASPALVĖS ŠVIESOSNorite sukurti išties įspūdingą šventinį vaizdą? Šis 1200 LED lempučių rinkinys, besitęsiantis net 50 metrų, suteikia neribotas dekoravimo galimybes.Šilta balta šviesa sukuria klasikinę, jaukią atmosferą – tai puikus pasiri...</description>
+      <link>https://vaivora.shop/1200-led-eglutes-girlianda-50-m-ant-plonos-vielutes-su-mirgejimo-efektu-ip44-apsaugos-klase</link>
+      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/a826aab5-b36d-40b0-9168-4914594edb36.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>39.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
