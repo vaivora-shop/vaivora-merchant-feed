@@ -1,6 +1,8 @@
 {
   "sitemap_urls": 945,
-  "products_written": 861,
-  "failed_urls": [],
+  "products_written": 860,
+  "failed_urls": [
+    "https://vaivora.shop/kampinis-slifuoklis-ffgroup-ag-125-1400c-hd-1400w-"
+  ],
   "output": "public/products.xml"
 }
