@@ -2661,7 +2661,7 @@
       <description>Produkto aprašymasODELO plieninis virdulys pasižymi funkcionalumu ir elegantišku dizainu. Balto ir auksinio marmuro raštas puikiai atrodo ant virtuvės stalviršio, o kontūrinis dizainas užtikrina patogų ir saugų naudojimą.Daugiasluoksnis pagrindas užtikrina greitą vandens įkaitimą, o nerūdijantis ...</description>
       <link>https://vaivora.shop/tradicinis-plieninis-virdulys-odelo-30l-od2283</link>
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/5c4bb192-b828-4103-8957-c10f771d81ff.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>35.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
@@ -4588,6 +4588,17 @@
       <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/9e2ed42c-d8d1-4415-87ff-cae1f5309463.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>67.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kampinis-slifuoklis-ffgroup-ag-125-1400c-hd-1400w-</g:id>
+      <title>Kampinis šlifuoklis FFgroup AG 125 1400C HD 1400W</title>
+      <description>„FFgroup AG 125 1400C HD“ 1400 W kampinis šlifuoklis su galingu 1400 W varikliu ir tiksliais krumpliaračiais, užtikrinančiais ilgą tarnavimo laiką be vibracijos.Greitai atleidžiama apsaugaApsauga nuo pakartotinio paleidimo, švelnus paleidimas ir pastovi galia sklandžiam darbuiAnglies šepetėliai s...</description>
+      <link>https://vaivora.shop/kampinis-slifuoklis-ffgroup-ag-125-1400c-hd-1400w-</link>
+      <g:image_link>https://cdn.zyrosite.com/cdn-ecommerce/store_01KCA8JHSZQX53KW2ZPYV0J8DD/assets/6851092b-14bd-47a8-9d35-b1c8f66717d1.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>84.00 EUR</g:price>
       <g:condition>new</g:condition>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
