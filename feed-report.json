@@ -1,9 +1,6 @@
 {
   "sitemap_urls": 944,
-  "products_written": 859,
-  "failed_urls": [
-    "https://vaivora.shop/grafinai-asociai",
-    "https://vaivora.shop/tactic-zaidimas-lentos-karalius"
-  ],
+  "products_written": 860,
+  "failed_urls": [],
   "output": "public/products.xml"
 }
